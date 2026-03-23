@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Fernando da Silva Almeida</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #0d1117;
+      color: #e6edf3;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #161b22;
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #30363d;
+    }
+
+    header h1 {
+      color: #58a6ff;
+      font-size: 20px;
+    }
+
+    nav a {
+      color: #e6edf3;
+      margin-left: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #58a6ff;
+    }
+
+    section {
+      padding: 60px 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .intro {
+      text-align: center;
+    }
+
+    .intro h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .intro p {
+      margin-bottom: 20px;
+      color: #8b949e;
+    }
+
+    .btn {
+      background: #238636;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 6px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #2ea043;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #58a6ff;
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #161b22;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #58a6ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #161b22;
+      border-top: 1px solid #30363d;
+    }
+
+    .social-icons span {
+      margin: 0 10px;
+      cursor: pointer;
+      font-size: 20px;
+    }
+
+    .social-icons span:hover {
+      color: #58a6ff;
+    }
+
+    a {
+      color: #58a6ff;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Fernando Almeida</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#formacao">Formação</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="intro" id="sobre">
+    <h2>Olá, eu sou Fernando da Silva Almeida 👋</h2>
+    <p>Estudante do 1º semestre de Análise e Desenvolvimento de Sistemas (ADS).</p>
+    <a href="#contato" class="btn">Entrar em Contato</a>
+  </section>
+
+  <section>
+    <h2>Habilidades</h2>
+    <div class="skills">
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">Lógica de Programação</div>
+    </div>
+  </section>
+
+  <section id="formacao">
+    <h2>Formação</h2>
+    <div class="card">
+      <p><strong>Curso:</strong> Análise e Desenvolvimento de Sistemas</p>
+      <p><strong>Instituição:</strong> Uninassau</p>
+      <p><strong>Status:</strong> 1º semestre (em andamento)</p>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="projects">
+      <div class="card">Projeto 1 (em desenvolvimento)</div>
+      <div class="card">Projeto 2 (em desenvolvimento)</div>
+      <div class="card">Projeto 3 (em desenvolvimento)</div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Email: <a href="mailto:almeidafernando05802@gmail.com">almeidafernando05802@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Fernando da Silva Almeida</p>
+    <div class="social-icons">
+      <span>🌐</span>
+      <span>📘</span>
+      <span>📸</span>
+      <span>🐦</span>
+    </div>
+  </footer>
+
+</body>
+</html>
